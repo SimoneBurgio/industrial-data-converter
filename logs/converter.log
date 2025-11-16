@@ -1,0 +1,7 @@
+2025-11-16 12:06:21,808 - industrial_converter - INFO - Logging configurato con successo.
+2025-11-16 12:06:21,808 - __main__ - INFO - --- Avvio del Convertitore Industriale ---
+2025-11-16 12:06:21,809 - __main__ - INFO - Cartella di INPUT: data\input
+2025-11-16 12:06:21,809 - __main__ - INFO - Cartella di OUTPUT: data\output
+2025-11-16 12:06:21,809 - __main__ - WARNING - Esempio di un avviso
+2025-11-16 12:06:21,810 - __main__ - ERROR - Esempio di un errore
+2025-11-16 12:06:21,810 - __main__ - INFO - --- Conversione completata (simulazione) ---

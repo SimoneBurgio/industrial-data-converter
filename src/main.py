@@ -1,22 +1,32 @@
-# Importiamo il nostro modulo 'settings' che abbiamo appena creato
+# Importiamo le nostre nuove funzioni
 from src.config import settings
+from src.utils.logging_config import setup_logging
+
+# Importiamo 'logging' per poter loggare da questo file
+import logging
+
+# Eseguiamo la configurazione del logger PRIMA di tutto
+# Così possiamo loggare ogni cosa che succede dopo
+setup_logging()
+
+# Otteniamo un logger per questo specifico file
+# (il nome 'src.main' verrà usato nel log)
+logger = logging.getLogger(__name__)
+
 
 def run_converter():
-    print("--- Avvio del Convertitore Industriale ---")
-    print(f"File di configurazione caricati con successo.")
+    logger.info("--- Avvio del Convertitore Industriale ---")
     
-    print("\n--- Percorsi ---")
-    print(f"Cartella di INPUT: {settings.INPUT_PATH}")
-    print(f"Tipo di dato: {type(settings.INPUT_PATH)}") # Verifica importante!
+    logger.debug("Questo messaggio NON apparirà (il livello è INFO)")
     
-    print(f"\nCartella di OUTPUT: {settings.OUTPUT_PATH}")
+    logger.info(f"Cartella di INPUT: {settings.INPUT_PATH}")
+    logger.info(f"Cartella di OUTPUT: {settings.OUTPUT_PATH}")
     
-    print(f"\n--- Logging ---")
-    print(f"Cartella di LOG: {settings.LOG_PATH}")
-    print(f"Nome file di LOG: {settings.LOG_FILE_NAME}")
+    logger.warning("Esempio di un avviso")
+    logger.error("Esempio di un errore")
+    
+    logger.info("--- Conversione completata (simulazione) ---")
 
-# Questo blocco standard di Python dice:
-# "Se qualcuno esegue questo file direttamente (es. 'python src/main.py'),
-# allora avvia la funzione run_converter()"
+
 if __name__ == "__main__":
     run_converter()
