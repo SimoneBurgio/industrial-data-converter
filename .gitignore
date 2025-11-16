@@ -1,0 +1,14 @@
+# Ambiente virtuale
+.venv/
+venv/
+
+# File di configurazione segreti
+.env
+
+# File generati da Python
+__pycache__/
+*.pyc
+
+# File generati da IDE
+.vscode/
+.idea/
