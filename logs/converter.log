@@ -18,3 +18,18 @@
 2025-11-17 19:46:34,482 - src.services.csv_processor - INFO - Righe scartate (non valide o malformate): 4
 2025-11-17 19:46:34,483 - __main__ - INFO - Elaborazione completata. Trovate 4 letture valide.
 2025-11-17 19:46:34,483 - __main__ - INFO - --- Fine del Convertitore Industriale ---
+2025-11-17 19:52:36,040 - industrial_converter - INFO - Logging configurato con successo.
+2025-11-17 19:52:36,041 - __main__ - INFO - --- Avvio del Convertitore Industriale ---
+2025-11-17 19:52:36,041 - src.services.csv_processor - INFO - Inizio elaborazione del file: data\input\sensor_data.csv
+2025-11-17 19:52:36,041 - src.services.csv_processor - WARNING - Riga 4: Dati non validi (es. fuori range): ['2025-11-17T18:02:00', 'sensor-01', '200.0', '46.1']
+2025-11-17 19:52:36,042 - src.services.csv_processor - WARNING - Riga 5: Formato non valido. Errore: could not convert string to float: 'test'. Riga: ['2025-11-17T18:03:00', 'sensor-03', 'test', '55.2']
+2025-11-17 19:52:36,042 - src.services.csv_processor - WARNING - Riga 6: Dati non validi (es. fuori range): ['2025-11-17T18:04:00', 'sensor-02', '-10.0', '102.0']
+2025-11-17 19:52:36,042 - src.services.csv_processor - WARNING - Riga 8: Formato non valido. Errore: Invalid isoformat string: 'riga_malformata'. Riga: ['riga_malformata', 'ciao']
+2025-11-17 19:52:36,042 - src.services.csv_processor - INFO - Elaborazione file completata: sensor_data.csv
+2025-11-17 19:52:36,043 - src.services.csv_processor - INFO - Righe totali lette (incluso header): 9
+2025-11-17 19:52:36,043 - src.services.csv_processor - INFO - Righe valide trovate: 4
+2025-11-17 19:52:36,043 - src.services.csv_processor - INFO - Righe scartate (non valide o malformate): 4
+2025-11-17 19:52:36,043 - __main__ - INFO - Elaborazione completata. Trovate 4 letture valide.
+2025-11-17 19:52:36,043 - src.services.data_exporter - INFO - Inizio esportazione di 4 righe valide su: data\output\valid_sensor_data.csv
+2025-11-17 19:52:36,044 - src.services.data_exporter - INFO - Esportazione completata. Scritte 4 righe.
+2025-11-17 19:52:36,044 - __main__ - INFO - --- Fine del Convertitore Industriale ---
